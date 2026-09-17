@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!--
+  ============================================================================
+  Fichier   : carton/index.html
+  Rôle      : page "easter egg" du portfolio, accessible via https://mmage.fr/carton
+              Elle demande un mot de passe, puis affiche une photo et un texte.
+  Contexte  : site statique hébergé sur GitHub Pages (aucun serveur applicatif),
+              donc toute la logique est côté client.
+  Mise en   : déposer ce dossier "carton" à la racine du dépôt, à côté de
+  ligne       index.html, avec la photo nommée "lounis.jpg" dans le même dossier.
+  Test local: python3 -m http.server 8000   puis   http://localhost:8000/carton/
+  ============================================================================
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accès restreint</title>
+
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+
+    <!-- On empêche l'indexation : un easter egg qui remonte dans Google n'en est plus un. -->
+    <meta name="robots" content="noindex, nofollow">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* ====================================================================
+           1. VARIABLES — reprise de la palette de style.css pour rester
+              cohérent avec le reste du portfolio.
+        ==================================================================== */
+        :root {
+            --fond-sombre: #0f172a;
+            --fond-carte: rgba(30, 41, 59, 0.6);
+            --texte-blanc: #f8fafc;
+            --texte-gris: #94a3b8;
+            --couleur-accent: #6366f1;
+            --lueur-accent: rgba(99, 102, 241, 0.5);
+            --couleur-erreur: #f87171;
+            --bordure-verre: 1px solid rgba(255, 255, 255, 0.1);
+            --police-principale: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--police-principale);
+            color: var(--texte-blanc);
+            background: radial-gradient(circle at top left, #1e1b4b, #0f172a, #000000);
+            background-attachment: fixed;
+            min-height: 100vh;
+            /* Flexbox pour centrer parfaitement la carte, horizontalement et verticalement. */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow: hidden; /* évite les barres de défilement causées par les cartons qui tombent */
+        }
+
+        /* ====================================================================
+           2. CARTE "VERRE" — le conteneur commun aux deux écrans
+        ==================================================================== */
+        .carte {
+            background-color: var(--fond-carte);
+            backdrop-filter: blur(8px);
+            border: var(--bordure-verre);
+            border-radius: 20px;
+            padding: 45px 40px;
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2; /* la carte reste au-dessus de l'animation de fond */
+        }
+
+        /* L'écran de révélation est plus large que celui du mot de passe. */
+        .carte--revelation {
+            max-width: 520px;
+        }
+
+        /* Classe utilitaire : masque un élément sans le supprimer du document. */
+        .cache {
+            display: none;
+        }
+
+        /* ====================================================================
+           3. ÉCRAN 1 : DEMANDE DU MOT DE PASSE
+        ==================================================================== */
+        .icone-cadenas {
+            font-size: 2.5rem;
+            color: var(--couleur-accent);
+            text-shadow: 0 0 25px var(--lueur-accent);
+            margin-bottom: 20px;
+        }
+
+        .titre {
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .sous-titre {
+            color: var(--texte-gris);
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        .champ-mot-de-passe {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 30px;
+            border: var(--bordure-verre);
+            background-color: rgba(15, 23, 42, 0.7);
+            color: var(--texte-blanc);
+            font-family: var(--police-principale);
+            font-size: 1rem;
+            text-align: center;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .champ-mot-de-passe:focus {
+            border-color: var(--couleur-accent);
+            box-shadow: 0 0 20px var(--lueur-accent);
+        }
+
+        .bouton-plein {
+            display: inline-block;
+            width: 100%;
+            margin-top: 15px;
+            padding: 14px 40px;
+            border: none;
+            border-radius: 30px;
+            background-color: var(--couleur-accent);
+            color: #fff;
+            font-family: var(--police-principale);
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 0 20px var(--lueur-accent);
+            transition: transform 0.2s;
+        }
+
+        .bouton-plein:hover {
+            transform: scale(1.04);
+        }
+
+        .message-erreur {
+            color: var(--couleur-erreur);
+            font-size: 0.85rem;
+            margin-top: 18px;
+            min-height: 20px; /* réserve la place pour éviter que la carte "saute" */
+        }
+
+        /* Animation de secousse déclenchée quand le mot de passe est faux. */
+        @keyframes secousse {
+            0%, 100% { transform: translateX(0); }
+            20%      { transform: translateX(-10px); }
+            40%      { transform: translateX(10px); }
+            60%      { transform: translateX(-6px); }
+            80%      { transform: translateX(6px); }
+        }
+
+        .secousse {
+            animation: secousse 0.4s ease;
+        }
+
+        /* ====================================================================
+           4. ÉCRAN 2 : RÉVÉLATION
+        ==================================================================== */
+        @keyframes apparition {
+            from { opacity: 0; transform: translateY(25px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .carte--revelation {
+            animation: apparition 0.6s ease;
+        }
+
+        .photo-cible {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;          /* recadre la photo sans la déformer */
+            border-radius: 50%;
+            border: 4px solid var(--couleur-accent);
+            box-shadow: 0 0 40px var(--lueur-accent);
+            margin-bottom: 25px;
+        }
+
+        .phrase-culte {
+            font-size: 2.1rem;
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -1px;
+            /* Dégradé appliqué sur le texte, comme les titres du portfolio. */
+            background: linear-gradient(90deg, #fff, var(--couleur-accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lien-retour {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--texte-gris);
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .lien-retour:hover {
+            color: #fff;
+        }
+
+        /* ====================================================================
+           5. PLUIE DE CARTONS (décor de fond, écran 2 uniquement)
+        ==================================================================== */
+        @keyframes chute {
+            from { transform: translateY(-15vh) rotate(0deg); opacity: 1; }
+            to   { transform: translateY(115vh) rotate(360deg); opacity: 0.2; }
+        }
+
+        .carton-qui-tombe {
+            position: fixed;
+            top: 0;
+            font-size: 1.8rem;
+            animation: chute linear infinite;
+            z-index: 1;
+            user-select: none;
+        }
+
+        /* ====================================================================
+           6. RESPONSIVE
+        ==================================================================== */
+        @media (max-width: 480px) {
+            .carte { padding: 35px 25px; }
+            .photo-cible { width: 170px; height: 170px; }
+            .phrase-culte { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ÉCRAN 1 : visible au chargement -->
+    <div class="carte" id="ecran-mot-de-passe">
+        <div class="icone-cadenas"><i class="fas fa-lock"></i></div>
+        <h1 class="titre">Accès restreint</h1>
+        <p class="sous-titre">Cette page n'est pas pour tout le monde. Si tu es au bon endroit, tu connais le mot de passe.</p>
+
+        <input type="password"
+               id="champ-mot-de-passe"
+               class="champ-mot-de-passe"
+               placeholder="Mot de passe"
+               autocomplete="off"
+               autofocus>
+
+        <button type="button" id="bouton-valider" class="bouton-plein">
+            <i class="fas fa-unlock"></i> Déverrouiller
+        </button>
+
+        <p class="message-erreur" id="message-erreur"></p>
+    </div>
+
+    <!-- ÉCRAN 2 : masqué tant que le mot de passe n'est pas bon -->
+    <div class="carte carte--revelation cache" id="ecran-revelation">
+        <img src="lounis.jpg" alt="Photo de Lounis" class="photo-cible">
+        <h1 class="phrase-culte">Je suis Lounis Carton</h1>
+        <a href="../" class="lien-retour"><i class="fas fa-arrow-left"></i> Retour au portfolio</a>
+    </div>
+
+    <script>
+        /* ====================================================================
+           LOGIQUE DE LA PAGE
+           --------------------------------------------------------------------
+           Le site est statique : il n'y a pas de serveur pour vérifier le mot
+           de passe. La vérification se fait donc dans le navigateur.
+           Plutôt que d'écrire le mot de passe en clair dans le code source,
+           on stocke son empreinte SHA-256 et on compare les empreintes.
+           Cela évite qu'il se lise d'un simple Ctrl+U, rien de plus :
+           ce n'est PAS une protection réelle (voir explications).
+        ==================================================================== */
+
+        /* Empreinte SHA-256 du mot de passe attendu ("carton"). */
+        const EMPREINTE_ATTENDUE = "94741ea49e3a3278b99a8d16e44be5866729e6bd5d2940825ac6d83857ebe5e8";
+
+        /* Récupération des éléments manipulés, une seule fois. */
+        const champMotDePasse = document.getElementById("champ-mot-de-passe");
+        const boutonValider   = document.getElementById("bouton-valider");
+        const messageErreur   = document.getElementById("message-erreur");
+        const ecranMotDePasse = document.getElementById("ecran-mot-de-passe");
+        const ecranRevelation = document.getElementById("ecran-revelation");
+
+        /**
+         * Calcule l'empreinte SHA-256 d'un texte et la renvoie en hexadécimal.
+         * Utilise l'API Web Crypto, native aux navigateurs (aucune dépendance).
+         *
+         * @param {string} texte  Le texte à hacher.
+         * @returns {Promise<string>} L'empreinte sous forme de 64 caractères hexadécimaux.
+         */
+        async function calculerEmpreinte(texte) {
+            // Web Crypto travaille sur des octets, pas sur des chaînes : on encode en UTF-8.
+            const octets = new TextEncoder().encode(texte);
+            const empreinteBrute = await crypto.subtle.digest("SHA-256", octets);
+
+            // Le résultat est un ArrayBuffer : on le convertit octet par octet en hexadécimal.
+            return Array.from(new Uint8Array(empreinteBrute))
+                .map(octet => octet.toString(16).padStart(2, "0"))
+                .join("");
+        }
+
+        /**
+         * Vérifie la saisie et affiche l'écran de révélation si elle est correcte.
+         * En cas d'erreur, secoue la carte et affiche un message.
+         */
+        async function verifierMotDePasse() {
+            // On normalise la saisie : espaces superflus et majuscules ne doivent pas bloquer.
+            const saisie = champMotDePasse.value.trim().toLowerCase();
+
+            if (saisie === "") {
+                afficherErreur("Il faut quand même écrire quelque chose.");
+                return;
+            }
+
+            const empreinteSaisie = await calculerEmpreinte(saisie);
+
+            if (empreinteSaisie === EMPREINTE_ATTENDUE) {
+                ecranMotDePasse.classList.add("cache");
+                ecranRevelation.classList.remove("cache");
+                lancerPluieDeCartons();
+            } else {
+                afficherErreur("Raté. Réfléchis à ton surnom.");
+            }
+        }
+
+        /**
+         * Affiche un message d'erreur et déclenche l'animation de secousse.
+         *
+         * @param {string} texte  Le message à afficher sous le champ.
+         */
+        function afficherErreur(texte) {
+            messageErreur.textContent = texte;
+
+            // On retire puis remet la classe, sinon l'animation ne se rejoue pas
+            // au deuxième essai (le navigateur considère qu'elle est déjà appliquée).
+            ecranMotDePasse.classList.remove("secousse");
+            void ecranMotDePasse.offsetWidth; // force le navigateur à recalculer le style
+            ecranMotDePasse.classList.add("secousse");
+
+            champMotDePasse.value = "";
+            champMotDePasse.focus();
+        }
+
+        /**
+         * Décor : génère des emojis carton qui tombent en fond d'écran.
+         * Purement cosmétique, appelé une seule fois après le déverrouillage.
+         */
+        function lancerPluieDeCartons() {
+            const NOMBRE_DE_CARTONS = 25;
+
+            for (let compteur = 0; compteur < NOMBRE_DE_CARTONS; compteur++) {
+                const carton = document.createElement("div");
+                carton.className = "carton-qui-tombe";
+                carton.textContent = "📦";
+
+                // Position horizontale, durée et décalage aléatoires pour éviter
+                // que tous les cartons tombent en même temps et au même endroit.
+                carton.style.left = Math.random() * 100 + "vw";
+                carton.style.animationDuration = (4 + Math.random() * 5) + "s";
+                carton.style.animationDelay = (Math.random() * 5) + "s";
+
+                document.body.appendChild(carton);
+            }
+        }
+
+        /* Deux façons de valider : le bouton, ou la touche Entrée dans le champ. */
+        boutonValider.addEventListener("click", verifierMotDePasse);
+
+        champMotDePasse.addEventListener("keydown", (evenement) => {
+            if (evenement.key === "Enter") {
+                verifierMotDePasse();
+            }
+        });
+    </script>
+
+</body>
+</html>
