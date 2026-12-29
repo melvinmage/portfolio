@@ -1,1026 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Melvin MAGE | Portfolio R&T & Cyber</title>
-    
-    <link rel="icon" type="image/png" href="images/favicon.png">
-
-    <meta name="description" content="Portfolio de Melvin MAGE, apprenti Administrateur Systèmes et Réseaux en BUT R&T spécialisé en Cybersécurité et Développement.">
-    <meta name="author" content="Melvin MAGE">
-
-    <meta property="og:title" content="Melvin MAGE - Futur Expert Cyber">
-    <meta property="og:description" content="Découvrez mes projets (FiveM, Python, Réseaux) et mon parcours en R&T.">
-    <meta property="og:image" content="https://mmage.fr/images/maggio.png"> <meta property="og:url" content="https://mmage.fr">
-    <meta property="og:type" content="website">
-    
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Melvin Mage, réseaux et cybersécurité</title>
+<meta name="description" content="Melvin Mage, apprenti administrateur systèmes et réseaux à Clermont-Ferrand, en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta name="author" content="Melvin Mage">
+<link rel="canonical" href="https://mmage.fr/">
+<meta property="og:type" content="profile"><meta property="profile:first_name" content="Melvin"><meta property="profile:last_name" content="Mage">
+<meta property="og:site_name" content="Melvin Mage"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Melvin Mage, réseaux et cybersécurité">
+<meta property="og:description" content="Melvin Mage, apprenti administrateur systèmes et réseaux à Clermont-Ferrand, en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta property="og:url" content="https://mmage.fr/"><meta property="og:image" content="https://mmage.fr/images/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Melvin Mage devant une montagne">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mmage.fr/#site","url":"https://mmage.fr/","name":"Melvin Mage","inLanguage":"fr"},{"@type":"ProfilePage","@id":"https://mmage.fr/","url":"https://mmage.fr/","name":"Melvin Mage, réseaux et cybersécurité","inLanguage":"fr","isPartOf":{"@id":"https://mmage.fr/#site"},"mainEntity":{"@id":"https://mmage.fr/#melvin"}},{"@type":"Person","@id":"https://mmage.fr/#melvin","name":"Melvin Mage","givenName":"Melvin","familyName":"Mage","url":"https://mmage.fr/","image":"https://mmage.fr/images/partage.jpg","jobTitle":"Apprenti administrateur systèmes et réseaux","worksFor":{"@type":"Organization","name":"Clermont Auvergne Métropole"},"affiliation":{"@type":"CollegeOrUniversity","name":"IUT Clermont Auvergne"},"homeLocation":{"@type":"City","name":"Clermont-Ferrand"},"knowsAbout":["Réseaux informatiques","Administration systèmes","Cybersécurité"],"sameAs":["https://www.linkedin.com/in/melvin-mage","https://github.com/melvinmage"]}]}</script>
+<meta name="theme-color" content="#2f78bd">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="icon" href="images/favicon.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <nav class="navigation">
-            <div class="logo">M²</div>
-            
-            <div class="burger-icon" id="burger-menu">
-                <i class="fas fa-bars"></i>
-            </div>
-
-            <ul class="liens-nav" id="nav-links">
-                <li><a href="#a-propos">À propos</a></li>
-                <li><a href="#formations">Formations</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#experiences">Expériences</a></li>
-                <li><a href="#projets">Projets</a></li>
-                <li><a href="#divers">Divers</a></li>
-                <li><a href="#cv">C.V</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-
-        <section id="a-propos" class="conteneur">
-            <h2 class="titre-section">À PROPOS DE MOI</h2>
-            <div class="boite-contenu profil-flex">
-                <div class="texte-profil">
-                    <h3>Je suis Melvin MAGE</h3>
-                    <h4>Apprenti Administrateur Systèmes et Réseaux</h4>
-<p>En BUT Réseaux et Télécommunications à l'IUT d'Aubière, je suis alternant au sein de la <strong>Direction des Usages Numériques de Clermont Auvergne Métropole</strong>. Cette immersion me permet d'appliquer mes compétences sur des infrastructures réelles.</p>
-<p>Passionné par le <strong>développement et l'automatisation</strong>, j'ai choisi ce cursus pour maîtriser l'architecture des réseaux et des systèmes, une base indispensable pour mon objectif : me spécialiser en <strong>cybersécurité</strong>.</p>
-                    <p>Je suis quelqu'un de naturellement <strong>curieux</strong>, <strong>rigoureux</strong> et j'accorde une importance primordiale à l'<strong>esprit d'équipe</strong>.</p>
-                    <p>À l'issue de mon BUT, j'ai pour perspective de poursuivre ma dynamique de montée en compétences en intégrant une <strong>école d'ingénieurs en alternance dès septembre 2028</strong>.</p>
-                    <a href="documents/mage_melvin_cv.pdf" class="bouton-plein" target="_blank"><i class="fas fa-eye"></i> Voir mon CV</a>
-                </div>
-                <div class="photo-profil">
-                    <img src="images/maggio.png" alt="Photo de Melvin Mage">
-                </div>
-            </div>
-        </section>
-
-        <section id="formations" class="conteneur">
-            <h2 class="titre-section">MES FORMATIONS</h2>
-            
-            <div class="liste-formations">
-                
-                <a href="#modale-iut" class="carte-formation">
-                    <div class="infos-gauche">
-                        <img src="images/logo_uca.svg" alt="Logo UCA" class="logo-ecole-mini"> 
-                        <div class="texte-ecole">
-                            <h3>IUT Clermont Auvergne</h3>
-                            <span>2025 - Présent</span>
-                        </div>
-                    </div>
-                    <i class="fas fa-arrow-right icone-fleche"></i>
-                </a>
-
-                <a href="#modale-lycee" class="carte-formation">
-                    <div class="infos-gauche">
-                        <img src="images/logo_pjb.png" alt="Logo Lycée" class="logo-ecole-mini">
-                        <div class="texte-ecole">
-                            <h3>Lycée Polyvalent Pierre Joël Bonté</h3>
-                            <span>2022 - 2025</span>
-                        </div>
-                    </div>
-                    <i class="fas fa-arrow-right icone-fleche"></i>
-                </a>
-
-            </div>
-        </section>
-
-        <div id="modale-iut" class="ecran-modale">
-            <a href="#formations" class="fond-flou"></a> <div class="boite-modale">
-                <a href="#formations" class="bouton-fermer">&times;</a>
-                
-                <div class="entete-modale">
-                    <img src="images/logo_uca.svg" alt="Logo UCA" class="logo-modale">
-                </div>
-
-                <div class="corps-modale">
-                    <h3>IUT Clermont Auvergne</h3>
-                    <p><strong>Localisation :</strong> Aubière, Puy-de-Dôme (63)</p>
-                    <p><strong>Année :</strong> 2025 - Présent</p>
-                    <p><strong>Obtention du diplôme :</strong> En cours</p>
-                    <p><strong>Formation :</strong> BUT Réseaux et Télécommunications</p>
-                    <p><strong>Statut :</strong> Alternant Administrateur Systèmes et Réseaux (1ère année)</p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Objectif de la formation</h4>
-                    <p>Le BUT R&T est une formation en 3 ans visant à former des techniciens supérieurs compétents en réseaux, télécommunications et cybersécurité.</p>
-
-                    <h4>Pourquoi l'IUT d'Aubière ?</h4>
-                    <p>J'ai un temps hésité avec le BUT Informatique par goût pour le code, mais j'ai choisi le R&T pour comprendre l'informatique <strong>en profondeur</strong>. Je ne voulais pas rester en surface (le logiciel) mais maîtriser l'infrastructure qui le supporte. C'est pour moi la voie royale pour exceller plus tard en <strong>cybersécurité</strong>, un domaine qui me passionne et où la compréhension technique du réseau est indispensable.</p>    
-                    <!--
-                    <div class="zone-telechargement">
-                        <a href="documents/releve_notes_1.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Relevé de notes S1</span>
-                        </a>
-                        <a href="documents/releve_notes_2.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Relevé de notes S2</span>
-                        </a>
-                    </div>
-                    -->
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-lycee" class="ecran-modale">
-            <a href="#formations" class="fond-flou"></a>
-            
-            <div class="boite-modale">
-                <a href="#formations" class="bouton-fermer">&times;</a>
-                
-                <div class="entete-modale">
-                    <img src="images/logo_pjb.png" alt="Logo PJB" class="logo-modale">
-                </div>
-
-                <div class="corps-modale">
-                    <h3>Lycée Polyvalent Pierre Joël Bonté</h3>
-                    <p><strong>Localisation :</strong> Riom, Puy-de-Dôme (63)</p>
-                    <p><strong>Année :</strong> 2022 - 2025</p>
-                    <p><strong>Obtention du diplôme :</strong> OUI - Mention Très Bien</p>
-                    <p><strong>Formation :</strong> Baccalauréat Général</p>
-                    <p><strong>Spécialités :</strong> Mathématiques, NSI (Numérique et Sciences Informatiques)</p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Objectif de la formation</h4>
-                    <p>L'objectif de mon parcours (spécialités <strong>Mathématiques</strong> et <strong>NSI</strong>, renforcées par l'option <strong>Maths Expertes</strong>) était d'acquérir une rigueur scientifique indispensable pour le supérieur. Ce cursus m'a permis d'assimiler très tôt des concepts avancés comme la programmation <strong>Python Orienté Objet</strong>, les bases de données (MySQL) et les protocoles réseaux (TCP/IP), me donnant une avance technique concrète pour le BUT.</p>
-
-                    <h4>Pourquoi ce parcours ?</h4>
-                    <p>J'ai saisi toutes les opportunités pour aller au-delà du programme scolaire. J'ai intégré la <strong>Section Européenne</strong> pour valider un niveau d'anglais solide (Certification <strong>Cambridge B2</strong> avec compétences C1), essentiel pour la veille technologique. C'est aussi dans ce cadre que j'ai pu concrétiser ma passion en participant aux <strong>Trophées NSI</strong> (création d'un jeu vidéo en images 360°), une expérience qui a confirmé ma vocation pour l'informatique.</p>
-                    
-                    <div class="zone-telechargement">
-                        <a href="documents/notes_bac.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Relevé notes<br>BAC</span>
-                        </a>
-                        <a href="documents/attestation_langues.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Attestation<br>Langues</span>
-                        </a>
-                        <a href="documents/cambridge.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Attestation<br>Cambridge</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <section id="competences" class="conteneur">
-            <h2 class="titre-section">MES COMPÉTENCES</h2>
-            
-            <input type="radio" name="type-competence" id="tab-humaines" checked>
-            <input type="radio" name="type-competence" id="tab-techniques">
-
-            <div class="boutons-toggle">
-                <label for="tab-humaines" class="btn-label">Humaines</label>
-                <label for="tab-techniques" class="btn-label">Techniques</label>
-            </div>
-
-            <div class="grille-competences contenu-humaines">
-                
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-tasks icone-violette"></i>
-                    <h3>Organisation</h3>
-                    <p>Je planifie rigoureusement mes tâches pour concilier efficacement mes périodes en entreprise et mes cours à l'IUT.</p>
-                </div>
-
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-users icone-violette"></i>
-                    <h3>Esprit d'équipe</h3>
-                    <p>Je m'investis activement, convaincu qu'on apprend plus vite en confrontant nos idées et en s'entraidant.</p>
-                </div>
-
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-search icone-violette"></i>
-                    <h3>Curiosité</h3>
-                    <p>Je teste de nouveaux outils et suis l'actualité cyber pour ne jamais rester sur mes acquis.</p>
-                </div>
-
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-shield-alt icone-violette"></i>
-                    <h3>Résilience</h3>
-                    <p>Je considère les difficultés comme un apprentissage et prends du recul pour mieux rebondir.</p>
-                </div>
-
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-compress-arrows-alt icone-violette"></i>
-                    <h3>Sang-froid</h3>
-                    <p>Je reste calme et lucide en urgence pour éviter toute précipitation contre-productive.</p>
-                </div>
-
-                <div class="boite-contenu carte-simple">
-                    <i class="fas fa-comments icone-violette"></i>
-                    <h3>Communication</h3>
-                    <p>J'expose clairement mon avis et discute des options pour avancer en toute transparence.</p>
-                </div>
-            </div>
-
-            <div class="grille-competences contenu-techniques">
-    
-                <a href="#modale-reseaux" class="boite-contenu carte-simple">
-                    <i class="fas fa-network-wired icone-violette"></i>
-                    <h3>Réseaux</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-                <a href="#modale-programmation" class="boite-contenu carte-simple">
-                    <i class="fas fa-laptop-code icone-violette"></i>
-                    <h3>Programmation</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-                <a href="#modale-telecom" class="boite-contenu carte-simple">
-                    <i class="fas fa-broadcast-tower icone-violette"></i>
-                    <h3>Télécommunications</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-                <a href="#modale-telephonie" class="boite-contenu carte-simple">
-                    <i class="fas fa-phone-alt icone-violette"></i>
-                    <h3>Téléphonie</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-                <a href="#modale-securite" class="boite-contenu carte-simple">
-                    <i class="fas fa-user-shield icone-violette"></i>
-                    <h3>Sécurité</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-                <a href="#modale-langues" class="boite-contenu carte-simple">
-                    <i class="fas fa-language icone-violette"></i>
-                    <h3>Langues</h3>
-                    <p>Cliquez pour en savoir plus</p>
-                </a>
-
-            </div>
-
-        </section>
-
-        <div id="modale-reseaux" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Compétences Réseaux</h3>
-                    
-                    <h4>Installation & Configuration (Cisco)</h4>
-                    <p>Lors des SAE et TP, j'ai configuré des architectures complètes sur routeurs et switchs Cisco (IOS).</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>CLI & Sécurisation :</strong> Navigation en ligne de commande, sécurisation des accès (SSH, mots de passe chiffrés).</li>
-                        <li><strong>Commutation :</strong> Segmentation par VLANs, configuration des trunks (802.1Q) et du Spanning Tree.</li>
-                        <li><strong>Routage :</strong> Mise en œuvre du routage statique et dynamique (RIPv2, OSPF multi-zones).</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Services & Analyse</h4>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Adressage :</strong> Maîtrise de l'IPv4 (VLSM, CIDR) et adressage IPv6 global/link-local.</li>
-                        <li><strong>Services :</strong> Déploiement de serveurs DHCP et DNS (sous Linux et Windows Server).</li>
-                        <li><strong>Analyse :</strong> Diagnostic réseau avec Wireshark (analyse de trames TCP/IP, ARP, ICMP).</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-programmation" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Programmation & Système</h3>
-                    
-                    <h4>Développement & Scripting</h4>
-                    <p>J'utilise le code pour automatiser l'administration système.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Python :</strong> Algorithmique avancée, manipulation de fichiers, sockets réseaux, introduction à la POO.</li>
-                        <li><strong>Bash / Shell :</strong> Scripts d'automatisation sous Linux (gestion utilisateurs, sauvegardes, logs).</li>
-                        <li><strong>Web :</strong> HTML5, CSS3, PHP et interaction avec bases de données.</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Administration Système</h4>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Linux (Debian) :</strong> Gestion des droits (chmod/chown), processus, et installation de paquets.</li>
-                        <li><strong>Virtualisation :</strong> Utilisation de VirtualBox pour déployer des machines virtuelles (Réseau NAT/Pont).</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-telecom" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Télécommunications</h3>
-                    
-                    <h4>Supports de Transmission</h4>
-                    <p>Étude physique du transport de l'information.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Guidés :</strong> Câblage Cuivre (Catégories, Paires torsadées) et Fibre Optique (Soudure, Réflectométrie).</li>
-                        <li><strong>Non-guidés :</strong> Propagation des ondes hertziennes, Wi-Fi.</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Traitement du Signal</h4>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Numérisation :</strong> Échantillonnage, Quantification, Codage.</li>
-                        <li><strong>Modulation :</strong> Compréhension des modulations d'amplitude, de fréquence et de phase.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-telephonie" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Téléphonie</h3>
-                    
-                    <h4>Architecture & Administration IPBX</h4>
-                    <p>Déploiement et gestion d'une solution de téléphonie d'entreprise basée sur <strong>XiVO et Asterisk</strong>.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Gestion des terminaux :</strong> Création et provisionnement d'utilisateurs (Deskphones Yealink, Softphones, terminaux sans fil DECT et postes analogiques via boîtiers ATA Cisco/Linksys).</li>
-                        <li><strong>Trunking & Routage :</strong> Configuration de liaisons Trunk SIP, gestion des contextes d'appels, ainsi que des règles de routage pour les appels entrants (SDA) et sortants.</li>
-                        <li><strong>Supervision :</strong> Monitoring en temps réel des services (daemons XiVO), analyse des statistiques de charge et diagnostic via la console CLI d'Asterisk.</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Fonctionnalités Avancées & Signalisation</h4>
-                    <p>Mise en œuvre de services collaboratifs et routages complexes.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Services additionnels :</strong> Configuration de groupes d'appels (stratégies simultanées/cycliques), de renvois d'appels (inconditionnels, sur non-réponse, DND) et création de salles de conférence.</li>
-                        <li><strong>Messagerie unifiée :</strong> Interconnexion de l'IPBX avec un serveur de messagerie ( Zimbra via relais SMTP) pour l'envoi de notifications de messages vocaux par e-mail.</li>
-                        <li><strong>Analyse de flux :</strong> Étude de la signalisation et des trames de protocole (REGISTER, 401 Unauthorized, INVITE, 200 OK) avec configuration du DTMF (RFC2833 / Auto).</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-securite" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Cybersécurité</h3>
-                    
-                    <h4>Sécurité Système & Réseau</h4>
-                    <p>Application des bonnes pratiques dès la conception.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Contrôle d'accès :</strong> Gestion stricte des droits utilisateurs (UGO sous Linux), ACLs sur routeurs Cisco.</li>
-                        <li><strong>Sécurisation des flux :</strong> Utilisation systématique de SSH au lieu de Telnet, SFTP au lieu de FTP.</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Hygiène Informatique</h4>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Veille :</strong> Suivi des vulnérabilités (CVE) et de l'actualité cyber (ANSSI).</li>
-                        <li><strong>Protection :</strong> Sensibilisation au Phishing, gestion des mots de passe robustes.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-langues" class="ecran-modale">
-            <a href="#competences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#competences" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <h3>Langues & Communication</h3>
-                    
-                    <h4>Anglais (Niveau B2)</h4>
-                    <p>L'anglais est mon outil de travail quotidien pour la tech.</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Documentation :</strong> Capacité à lire et comprendre des datasheets et documentations techniques complexes (Cisco, RFC).</li>
-                        <li><strong>Communication :</strong> Aisance à l'oral et à l'écrit en contexte professionnel international.</li>
-                    </ul>
-                    <hr class="separateur">
-                    <h4>Espagnol (Niveau B1+)</h4>
-                    <p>Je dispose également d'un niveau intermédiaire en espagnol. Je suis capable de comprendre les points essentiels d'une discussion et de m'exprimer sur des sujets familiers, une compétence complémentaire qui témoigne de ma curiosité culturelle.</p>
-                </div>
-            </div>
-        </div>
-
-        <section id="experiences" class="conteneur">
-            <h2 class="titre-section">MES EXPÉRIENCES</h2>
-            
-            <div class="grille-projets">
-                
-                <a href="#modale-eurovia" class="carte-projet">
-                    
-                    <div class="image-projet" style="background-image: url('images/eurovia.png');">
-                        <div class="overlay-projet">
-                            <i class="fas fa-hard-hat"></i> </div>
-                    </div>
-                    
-                    <div class="content-projet">
-                        <h3>Ouvrier Travaux Publics - Eurovia</h3>
-                        <p class="desc-courte">Participation au projet d'aménagement urbain du BHNS (Bus à Haut Niveau de Service). Une expérience formatrice sur la sécurité et le travail d'équipe.</p>
-                        
-                        <div class="tags-projet">
-                            <span>Rigueur</span>
-                            <span>Sécurité</span>
-                            <span>Travail d'équipe</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <div id="modale-eurovia" class="ecran-modale">
-            <a href="#experiences" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#experiences" class="bouton-fermer">&times;</a>
-
-                <div class="corps-modale">
-                    <h3>Ouvrier Travaux Publics - Eurovia</h3>
-                    <p><strong>Lieu :</strong> Clermont-Ferrand (Puy-de-Dôme)</p>
-                    <p><strong>Période :</strong> Été 2025 (4 semaines au total)</p>
-                    <p><strong>Statut :</strong> Intérimaire</p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Situation initiale</h4>
-                    <p>À la suite de l'obtention de mon baccalauréat et avant d'intégrer le BUT R&T, j'ai souhaité mettre à profit ma période estivale pour découvrir le monde professionnel au travers d'une expérience exigeante. Plutôt que de choisir un emploi sédentaire, j'ai volontairement opté pour le secteur des Travaux Publics via l'agence d'intérim, intégrant ainsi les équipes d'Eurovia sur un projet d'envergure métropolitaine.</p>
-
-                    <h4>But</h4>
-                    <p>L'objectif de cette mission était de renforcer les équipes de voirie mobilisées sur le projet <strong>InspiRe (Bus à Haut Niveau de Service - BHNS)</strong>. Mon but personnel était de développer mon adaptabilité, ma résistance à l'effort et ma capacité à travailler en équipe dans un environnement soumis à de fortes contraintes de délais et de sécurité.</p>
-
-                    <h4>Tâches</h4>
-                    <p>Intégré à une équipe de terrain, j'ai participé quotidiennement à l'avancée du chantier via diverses missions techniques :</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Génie Civil & Maçonnerie :</strong> Réalisation de coffrages bois sur mesure pour des regards techniques, calage et alignement précis de bordures de trottoirs et voies de bus.</li>
-                        <li><strong>Terrassement :</strong> Préparation des fonds de forme et réalisation de tranchées pour le passage des réseaux, en respectant scrupuleusement les plans d'exécution.</li>
-                        <li><strong>Sécurité & Logistique :</strong> Gestion du balisage, régulation de la circulation alternée et maintien de la propreté du site pour garantir la sécurité des usagers et des ouvriers.</li>
-                    </ul>
-
-                    <h4>Valeur ajoutée</h4>
-                    <p>Bien que cette expérience soit éloignée de l'informatique, elle m'a apporté des compétences transverses essentielles pour mon futur métier en réseaux et cybersécurité :</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>La culture de la Sécurité (HSE) :</strong> J'ai intégré l'importance vitale du respect des procédures et du port des EPI (Équipements de Protection Individuelle). Cette rigueur face aux risques physiques est directement transposable à la gestion des risques numériques.</li>
-                        <li><strong>Le travail d'équipe :</strong> J'ai appris à communiquer efficacement dans un environnement bruyant et stressant, où la coordination est indispensable pour éviter les accidents et tenir les délais.</li>
-                        <li><strong>La résilience :</strong> Cette expérience m'a appris à garder ma concentration et mon efficacité même dans des conditions difficiles (chaleur, fatigue physique).</li>
-                    </ul>
-
-                    <div class="zone-telechargement">
-                        <a href="images/coffrage.jpg" class="bouton-doc" target="_blank">
-                            <i class="fas fa-eye"></i>
-                            <span>Voir mon travail</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <section id="projets" class="conteneur">
-            <h2 class="titre-section">MES PROJETS</h2>
-            
-            <div class="zone-slider-infini">
-                <div class="track-projets">
-                    
-                    <a href="#modale-projet-fivem" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/fivem.png');">
-                            <div class="overlay-projet"><i class="fas fa-gamepad"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Développement FiveM</h3>
-                            <p class="desc-courte">Création de serveurs GTA V RP complets : 1000h de développement, gestion de communauté, optimisation et bien d'autres sujets..</p>
-                            <div class="tags-projet"><span>Lua</span><span>MySQL</span><span>UI/UX</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-guessmyclass" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/gmc.png');">
-                            <div class="overlay-projet"><i class="fas fa-school"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>GuessMyClass</h3>
-                            <p class="desc-courte">Conception d'un jeu type "GeoGuessr" pour les portes ouvertes du lycée : Exploration 360°, algorithme de distance et base de données.</p>
-                            <div class="tags-projet"><span>Python</span><span>SQL</span><span>Graphisme</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-sae15" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae15.jpeg');">
-                            <div class="overlay-projet"><i class="fas fa-calendar-check"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Planificateur IUT</h3>
-                            <p class="desc-courte">Automatisation de l'analyse d'emploi du temps via l'API ADE. Traitement de données massives, correction de bugs critiques et export personnalisé.</p>
-                            <div class="tags-projet"><span>Python</span><span>Pandas</span><span>Données</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-cyberskills" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae23.png');">
-                            <div class="overlay-projet"><i class="fas fa-shield-alt"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>CyberSkills</h3>
-                            <p class="desc-courte">Conception et développement d'une application web dynamique de gestion des compétences en cybersécurité avec suivi de progression et d'acquis.</p>
-                            <div class="tags-projet"><span>PHP</span><span>MySQL</span><span>Sécurité</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-projet-integratif" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/patapied.jpg');">
-                            <span class="badge-status">En cours</span>
-                            <div class="overlay-projet"><i class="fas fa-network-wired"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Projet Intégratif</h3>
-                            <p class="desc-courte">Conception et déploiement d'une infrastructure réseau et système sécurisée de campus : routage OSPF, services redondants et cloisonnement DMZ.</p>
-                            <div class="tags-projet"><span>Architecture</span><span>Sécurité</span><span>Linux</span></div>
-                        </div>
-                    </a>
-
-                                        <a href="#modale-projet-fivem" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/fivem.png');">
-                            <div class="overlay-projet"><i class="fas fa-gamepad"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Développement FiveM</h3>
-                            <p class="desc-courte">Création de serveurs GTA V RP complets : 1000h de développement, gestion de communauté, optimisation et bien d'autres sujets..</p>
-                            <div class="tags-projet"><span>Lua</span><span>MySQL</span><span>UI/UX</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-guessmyclass" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/gmc.png');">
-                            <div class="overlay-projet"><i class="fas fa-school"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>GuessMyClass</h3>
-                            <p class="desc-courte">Conception d'un jeu type "GeoGuessr" pour les portes ouvertes du lycée : Exploration 360°, algorithme de distance et base de données.</p>
-                            <div class="tags-projet"><span>Python</span><span>SQL</span><span>Graphisme</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-sae15" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae15.jpeg');">
-                            <div class="overlay-projet"><i class="fas fa-calendar-check"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Planificateur IUT</h3>
-                            <p class="desc-courte">Automatisation de l'analyse d'emploi du temps via l'API ADE. Traitement de données massives, correction de bugs critiques et export personnalisé.</p>
-                            <div class="tags-projet"><span>Python</span><span>Pandas</span><span>Données</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-cyberskills" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae23.png');">
-                            <div class="overlay-projet"><i class="fas fa-shield-alt"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>CyberSkills</h3>
-                            <p class="desc-courte">Conception et développement d'une application web dynamique de gestion des compétences en cybersécurité avec suivi de progression et d'acquis.</p>
-                            <div class="tags-projet"><span>PHP</span><span>MySQL</span><span>Sécurité</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-projet-integratif" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/patapied.jpg');">
-                            <span class="badge-status">En cours</span>
-                            <div class="overlay-projet"><i class="fas fa-network-wired"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Projet Intégratif</h3>
-                            <p class="desc-courte">Conception et déploiement d'une infrastructure réseau et système sécurisée de campus : routage OSPF, services redondants et cloisonnement DMZ.</p>
-                            <div class="tags-projet"><span>Architecture</span><span>Sécurité</span><span>Linux</span></div>
-                        </div>
-                    </a>                    <a href="#modale-projet-fivem" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/fivem.png');">
-                            <div class="overlay-projet"><i class="fas fa-gamepad"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Développement FiveM</h3>
-                            <p class="desc-courte">Création de serveurs GTA V RP complets : 1000h de développement, gestion de communauté, optimisation et bien d'autres sujets..</p>
-                            <div class="tags-projet"><span>Lua</span><span>MySQL</span><span>UI/UX</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-guessmyclass" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/gmc.png');">
-                            <div class="overlay-projet"><i class="fas fa-school"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>GuessMyClass</h3>
-                            <p class="desc-courte">Conception d'un jeu type "GeoGuessr" pour les portes ouvertes du lycée : Exploration 360°, algorithme de distance et base de données.</p>
-                            <div class="tags-projet"><span>Python</span><span>SQL</span><span>Graphisme</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-sae15" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae15.jpeg');">
-                            <div class="overlay-projet"><i class="fas fa-calendar-check"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Planificateur IUT</h3>
-                            <p class="desc-courte">Automatisation de l'analyse d'emploi du temps via l'API ADE. Traitement de données massives, correction de bugs critiques et export personnalisé.</p>
-                            <div class="tags-projet"><span>Python</span><span>Pandas</span><span>Données</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-cyberskills" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/sae23.png');">
-                            <div class="overlay-projet"><i class="fas fa-shield-alt"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>CyberSkills</h3>
-                            <p class="desc-courte">Conception et développement d'une application web dynamique de gestion des compétences en cybersécurité avec suivi de progression et d'acquis.</p>
-                            <div class="tags-projet"><span>PHP</span><span>MySQL</span><span>Sécurité</span></div>
-                        </div>
-                    </a>
-
-                    <a href="#modale-projet-integratif" class="carte-projet">
-                        <div class="image-projet" style="background-image: url('images/patapied.jpg');">
-                            <span class="badge-status">En cours</span>
-                            <div class="overlay-projet"><i class="fas fa-network-wired"></i></div>
-                        </div>
-                        <div class="content-projet">
-                            <h3>Projet Intégratif</h3>
-                            <p class="desc-courte">Conception et déploiement d'une infrastructure réseau et système sécurisée de campus : routage OSPF, services redondants et cloisonnement DMZ.</p>
-                            <div class="tags-projet"><span>Architecture</span><span>Sécurité</span><span>Linux</span></div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <div id="modale-projet-fivem" class="ecran-modale">
-            <a href="#projets" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#projets" class="bouton-fermer">&times;</a>
-
-                <div class="corps-modale">
-                    <h3>90's Life & Développement Lua</h3>
-                    <p><strong>Rôle :</strong> Développeur</p>
-                    <p><strong>Contexte :</strong> Serveur GTA V RP (FiveM)</p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Objectif</h4>
-                    <p>Tout a commencé en 2022 par une simple curiosité qui s'est transformée en vocation : comprendre comment fonctionnaient les serveurs de jeu sur lesquels je jouais. Après avoir accumulé près de <strong>1000 heures d'apprentissage autodidacte</strong> sur mes propres serveurs de test, j'ai rejoint le projet ambitieux <em>"90's Life"</em>. Le but était technique et créatif : bâtir le tout premier serveur Roleplay francophone stable sur la map de <em>Vice City</em>, en repoussant les limites du moteur de jeu pour offrir une expérience fluide à une centaine de joueurs simultanés.</p>
-
-                    <h4>Ma mission</h4>
-                    <p>En tant que développeur, je ne voulais pas seulement que "ça marche", je voulais que ce soit parfait. J'ai développé une véritable obsession pour l'optimisation. Je passais mes nuits à refactoriser le code, traquant la moindre milliseconde de latence avec la commande <code>resmon 1</code>. Mon standard était non négociable : mes scripts devaient tourner à <strong>0.00ms</strong> de consommation CPU.
-                    <br><br>
-                    J'ai touché à tout : de la base de données MySQL à l'interface utilisateur en HTML/CSS, en passant par le mapping 3D sur Blender et CodeWalker. Cette expertise technique m'a d'ailleurs ouvert des portes inattendues, m'amenant à échanger techniquement avec de gros créateurs de contenu comme <strong>Unwin et Lasalle</strong> pour la conception de leurs propres serveurs.</p>
-
-                    <h4>Résultat & Leçon de vie</h4>
-                    <p>Le lancement fut une réussite technique et humaine avec plus de <strong>140 joueurs connectés</strong> simultanément et des retours enthousiastes sur la fluidité du gameplay. Mais l'aventure s'est arrêtée brutalement : un collaborateur ayant les pleins accès a supprimé l'intégralité du travail suite à un différend, détruisant des mois d'efforts en quelques secondes.
-                    <br><br>
-                    Cette expérience a été un électrochoc. Elle a transformé le joueur passionné en futur professionnel de la sécurité. J'ai appris "à la dure" qu'un code parfait ne sert à rien sans une politique de sécurité rigoureuse. C'est cet événement précis qui a forgé ma volonté de me spécialiser en <strong>Cybersécurité</strong> : pour que la gestion des accès (IAM) et les sauvegardes ne soient plus jamais une option, mais la fondation de tout projet.</p>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-guessmyclass" class="ecran-modale">
-            <a href="#projets" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#projets" class="bouton-fermer">&times;</a>
-                
-                <div class="corps-modale">
-                    <h3>GuessMyClass - Exploration 360°</h3>
-                    <p><strong>Rôle :</strong> Développeur Fullstack & Graphiste</p>
-                    <p><strong>Contexte :</strong> Participation aux <strong style="color: var(--couleur-accent);">Trophées NSI</strong></p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Objectif : Le Défi Trophées NSI</h4>
-                    <p>Dans le cadre du concours national des <strong>Trophées NSI</strong>, notre équipe de 5 étudiants a relevé le défi de concevoir une application innovante pour valoriser notre lycée. L'objectif était de créer un outil ludique pour les <strong>Journées Portes Ouvertes</strong> : une version interne de "GeoGuessr" où le visiteur doit se repérer à partir de photos 360° des salles de classe.</p>
-
-                    <h4>Ma mission : Le pont entre Design et Code</h4>
-                    <p>Mon rôle a été particulièrement polyvalent, assurant la cohérence entre la technique et le visuel :</p>
-                    <ul style="color: var(--texte-gris);">
-                        <li><strong>Architecture & Cartographie :</strong> J'ai redessiné intégralement les <strong>plans du lycée</strong> pour les intégrer au moteur du jeu, permettant un placement précis du marqueur (Gestion des étages RDC/Niveau 1).</li>
-                        <li><strong>Développement Python :</strong> J'ai codé des interfaces clés comme la page de connexion (respectant le RGPD avec génération d'identifiants anonymes) et la page "À propos".</li>
-                        <li><strong>Identité Visuelle :</strong> J'ai conçu la <strong>charte graphique</strong> complète, garantissant un rendu professionnel indispensable pour un concours de ce niveau. Cependant, nous devions seulement utiliser des librairies Python, donc le design était limité. Cela a vraiment été un frein à la direction artistique que j'ai proposé.</li>
-                    </ul>
-
-                    <h4>Résultat & Démonstration</h4>
-                    <p>Le projet a abouti à une application totalement fonctionnelle intégrant un système de score complexe, un classement SQL et un mode "Versus".</p>
-                    
-                    <div class="video-responsive">
-                        <iframe title="GuessMyClass (GMC)" width="560" height="315" src="https://tube-sciences-technologies.apps.education.fr/videos/embed/c8h6HdNWHtEUHY1RkFp4Mk" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style="border: 0px;"></iframe>
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-        
-        <div id="modale-sae15" class="ecran-modale">
-            <a href="#projets" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#projets" class="bouton-fermer">&times;</a>
-
-                <div class="corps-modale">
-                    <h3>Planificateur & Analyse de Données ADE</h3>
-                    <p><strong>Rôle :</strong> Développeur Python (Data)</p>
-                    <p><strong>Contexte :</strong> SAE 15 - Traitement de données</p>
-                    
-                    <hr class="separateur">
-
-                    <h4>Objectif</h4>
-                    <p>L'objectif était de développer un outil capable d'aider les étudiants à organiser leurs retours de vacances. Le script devait interroger les données brutes de l'emploi du temps universitaire (ADE), filtrer des milliers d'entrées pour un groupe spécifique, et identifier automatiquement la date, l'heure et la salle du premier cours après chaque période de congés (Toussaint, Noël, Hiver, Printemps).</p>
-
-                    <h4>Ma mission</h4>
-                    <p>Au-delà de l'utilisation de la librairie <strong>Pandas</strong> pour manipuler les DataFrames (filtrage par groupe, tri chronologique), j'ai été confronté à un problème d'intégrité des données.</p>
-                    <p>J'ai aussi été confronté à <strong>un problème d'intégrité critique</strong>. Le script fourni par l'enseignant pour la conversion <code>.ics</code> vers <code>.csv</code> comportait une faille logique : l'absence de gestion des fuseaux horaires, entraînant un décalage de 2 heures sur tout le planning.</p>
-                    <p>J'ai audité le code pour identifier l'anomalie et développé un correctif gérant l'offset UTC. Soucieux de la réussite collective, j'ai documenté et partagé ce patch <strong>avec l'ensemble de la promotion</strong>, permettant à mes camarades d'éviter cette erreur silencieuse dans leurs propres projets.</p>
-
-                    <h4>Résultat</h4>
-                    <p>Le programme final permet d'exporter un planning précis et sans erreur. Voici un aperçu de la sortie du script :</p>
-
-                    <div class="terminal-virtuel">
-                        <span class="terminal-line cmd-input">> python main.py</span><br>
-                        <span class="terminal-line">Quel est votre groupe de TP ?</span>
-                        <span class="terminal-line">1) TP1</span>
-                        <span class="terminal-line">2) TP2</span>
-                        <span class="terminal-line">3) TP3</span>
-                        <span class="terminal-line">4) TP4</span>
-                        <span class="terminal-line cmd-input">> 4</span><br>
-                        <span class="terminal-line">...</span><br>
-                        <span class="terminal-line">--- Rentrée des Vacances d'hiver ---</span>
-                        <span class="terminal-line">Date   : 2026-02-23</span>
-                        <span class="terminal-line">Heure  : 09:00</span>
-                        <span class="terminal-line">Module : Téléphonie2</span>
-                        <span class="terminal-line">Salle  : A5-A5bis</span>
-                        <span class="terminal-line">Prof   : TOUSSAINT JOEL</span><br>
-                        <span class="terminal-line">...</span>
-                    </div>
-
-                    <br>
-                    <a href="https://github.com/melvinmage/sae15/tree/main" class="bouton-doc" target="_blank">
-                        <i class="fa-brands fa-python"></i>
-                        <span>Voir le projet</span>
-                    </a>
-
-                    <h4>La leçon "Cyber"</h4>
-                    <p>Ce projet m'a prouvé qu'en informatique, on ne peut jamais faire confiance aveuglément à la donnée brute ou aux scripts par défaut. La vérification de l'intégrité (ici, les horaires) est une étape clé que je retrouve aujourd'hui dans l'analyse de logs en sécurité.</p>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-projet-integratif" class="ecran-modale">
-            <a href="#projets" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#projets" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <span class="statut-projet-tag">Projet Académique — En cours de réalisation</span>
-                    <h3>Infrastructure Réseau & Système de Campus</h3>
-                    
-                    <h4>Objectif du Projet</h4>
-                    <p>Conception et déploiement complet d'une architecture d'entreprise sécurisée, hautement disponible et redondante pour interconnecter différents services d'un campus universitaire.</p>
-                    
-                    <hr class="separateur">
-                    
-                    <h4>Spécifications Techniques</h4>
-                    <ul style="color: var(--texte-gris); margin-bottom: 20px;">
-                        <li><strong>Ingénierie Réseau :</strong> Découpage d'adresses (VLSM), segmentation par VLANs (Administration, Enseignants, Étudiants, Wi-Fi, DMZ) et mise en œuvre du routage dynamique <strong>OSPF</strong> pour l'interconnexion des cœurs de réseau.</li>
-                        <li><strong>Services Réseau Critiques :</strong> Configuration de serveurs <strong>DHCP</strong> (avec baux statiques et agents relais) et d'une architecture <strong>DNS</strong> pour la résolution locale et externe.</li>
-                        <li><strong>Sécurité & Cloisonnement :</strong> Implémentation d'une <strong>DMZ</strong> pour isoler les serveurs publics (Web, Mail, DNS externe) et filtrage strict des flux inter-VLAN via des listes de contrôle d'accès (ACLs) et pare-feu.</li>
-                        <li><strong>Services Applicatifs :</strong> Déploiement d'un serveur Web (Apache/Nginx) et d'un serveur de messagerie interne sécurisé.</li>
-                    </ul>
-
-                    <hr class="separateur">
-
-                    <h4>État d'avancement & Résultats attendus</h4>
-                    <div style="background: rgba(112, 0, 255, 0.1); border-left: 4px solid #7000ff; padding: 15px; border-radius: 4px; margin-top: 15px;">
-                        <p style="margin: 0; font-weight: bold; color: #fff;"><i class="fas fa-spinner fa-spin"></i> Phase actuelle : Maquetting et Tests Unitaires</p>
-                        <p style="margin: 5px 0 0 0; font-size: 0.95rem; color: var(--texte-gris);">La phase de conception théorique, le plan d'adressage complet et l'architecture des flux ont été validés en équipe. Le déploiement des maquettes virtuelles et la configuration des services sous Linux sont actuellement en cours de finalisation.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-cyberskills" class="ecran-modale">
-            <a href="#projets" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#projets" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <span class="statut-projet-tag">SAÉ 23 — Application Web</span>
-                    <h3>CyberSkills : Plateforme de Compétences Cyber</h3>
-                    
-                    <h4>Présentation du Projet</h4>
-                    <p>Développement en binôme d'une solution web dynamique permettant aux utilisateurs de cartographier, suivre et valider leurs compétences techniques en sécurité informatique et systèmes.</p>
-                    
-                    <hr class="separateur">
-                    
-                    <h4>Architecture & Fonctionnalités Implémentées</h4>
-                    <ul style="color: var(--texte-gris); margin-bottom: 20px;">
-                        <li><strong>Modélisation Relationnelle :</strong> Conception d'une base de données relationnelle sous <strong>MySQL</strong> structurant les utilisateurs, les catégories (Réseau, Cryptographie, Pentest...) et les niveaux d'acquisition.</li>
-                        <li><strong>Backend Dynamique :</strong> Programmation en <strong>PHP</strong> pour la logique métier (authentification sécurisée, sessions utilisateurs, requêtes de traitement CRUD et affichage adaptatif des progressions).</li>
-                        <li><strong>Interface Sur-Mesure :</strong> Intégration d'une interface utilisateur moderne, responsive et épurée développée de A à Z en <strong>HTML5 et CSS3</strong> pour faciliter la lecture des tableaux de bord.</li>
-                        <li><strong>Sécurisation Applicative :</strong> Sensibilisation et traitement des données contre les vulnérabilités du Web (sécurisation des requêtes SQL, hachage des mots de passe, gestion stricte des sessions).</li>
-                    </ul>
-
-                    <hr class="separateur">
-
-                    <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 15px;">
-                        <a href="documents/documentation_cyberskills.pdf" class="bouton-doc" target="_blank">
-                            <i class="fas fa-file-pdf"></i>
-                            <span>Voir la doc PDF</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <section id="divers" class="conteneur">
-            <h2 class="titre-section">DIVERS</h2>
-            
-            <div class="grille-hobbies-v2">
-                
-                <a href="#modale-passion-rando" class="carte-hobby-v2 carte-rando-anim" style="text-decoration: none;">
-                    <div class="overlay-hobby-v2">
-                        <div class="entete-hobby">
-                            <i class="fas fa-hiking icone-hobby-v2"></i>
-                            <h3>Randonnée & Photo</h3>
-                        </div>
-                        <p>Ma source d’équilibre. La montagne forge ma persévérance, et la photographie me donne l’occasion d’immortaliser ces moments de coupure totale, loin du numérique.</p>
-                    </div>
-                </a>
-
-                <a href="#modale-passion-piano" class="carte-hobby-v2" style="background-image: url('images/piano.jpg'); text-decoration: none;">
-                    <div class="overlay-hobby-v2">
-                        <div class="entete-hobby">
-                            <i class="fas fa-music icone-hobby-v2"></i>
-                            <h3>Piano</h3>
-                        </div>
-                        <p>Mon véritable sas de décompression. Si le piano exige de la rigueur, c'est avant tout mon moyen privilégié pour me vider la tête, évacuer le stress et me relaxer totalement après une journée chargée.</p>
-                    </div>
-                </a>
-
-            </div>
-        </section>
-
-        <!-- Modale Passion Randonnée -->
-        <div id="modale-passion-rando" class="ecran-modale">
-            <a href="#divers" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#divers" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <span class="statut-projet-tag">Exploration & Montagne</span>
-                    <h3>Mes Randonnées</h3>
-                    <p>La randonnée est ma source d'équilibre. Qu'il s'agisse de parcourir mes sentiers locaux ou de m'attaquer à des massifs alpins, j'y trouve la persévérance nécessaire pour dépasser mes limites.</p>
-                    
-                    <hr class="separateur">
-                    
-                    <!-- Rando 1 : Lac Noir -->
-                    <div style="margin-bottom: 30px;">
-                        <img src="images/rando_lac_noir.jpg" alt="Lac Noir Suisse" style="width:100%; height:220px; object-fit:cover; border-radius:8px; margin-bottom:10px; display:block;">
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Lac Noir (Suisse) — Randonnée des deux vallées</strong><br>Un parcours mémorable avec une section technique en limite d'escalade. Un pur banger qui demande autant de vigilance que de conditions physiques.</p>
-                    </div>
-
-                    <!-- Rando 2 : Sancy -->
-                    <div style="margin-bottom: 30px;">
-                        <img src="images/rando_sancy.jpg" alt="Massif du Sancy" style="width:100%; height:220px; object-fit:cover; border-radius:8px; margin-bottom:10px; display:block;">
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Le Massif du Sancy (Auvergne)</strong><br>Mes terres d'entraînement. Des sorties régulières sur les lignes de crêtes escarpées du plus haut sommet du Massif central, parfaites pour maintenir le rythme et l'endurance.</p>
-                    </div>
-
-                    <!-- Rando 3 : Objectif Oeschinen -->
-                    <div>
-                        <div style="position: relative;">
-                            <img src="images/rando_oeschinen.jpg" alt="Lac d'Oeschinen" style="width:100%; height:220px; object-fit:cover; border-radius:8px; margin-bottom:10px; display:block; filter: grayscale(40%);">
-                            <span style="position: absolute; bottom: 20px; right: 20px; background: rgba(15, 23, 42, 0.85); padding: 5px 12px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: var(--couleur-accent); border: 1px solid rgba(255,255,255,0.1);"><i class="fas fa-calendar-alt"></i> Objectif Été 2026</span>
-                        </div>
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Lac d'Oeschinen (Suisse) — Prochain Jalon</strong><br>Planifié pour cet été 2026. Un trek d'envergure prévu autour de ce lac alpin niché au milieu des falaises du bachalp, combinant bivouac et dénivelé important.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="modale-passion-piano" class="ecran-modale">
-            <a href="#divers" class="fond-flou"></a>
-            <div class="boite-modale">
-                <a href="#divers" class="bouton-fermer">&times;</a>
-                <div class="corps-modale">
-                    <span class="statut-projet-tag">Pratique Autodidacte</span>
-                    <h3>Le Piano</h3>
-                    <p>Le piano me demande de la rigueur et de la concentration, mais c'est surtout le meilleur moyen que j'ai trouvé pour m'évader après mes journées d'apprentissage et de cours.</p>
-                    
-                    <hr class="separateur">
-                    
-                    <!-- Morceau 1 : Van Gogh -->
-                    <div style="margin-bottom: 30px;">
-                        <h4 style="color: var(--couleur-accent, #6366f1); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 8px;">Morceau maîtrisé (100%)</h4>
-                        
-                        <!-- Mini-carte externe pour contourner le blocage iFrame -->
-                        <a href="https://youtu.be/l-fxH--8LFI?si=jA_Q8hm3JUk4elPb" class="bouton-doc" target="_blank" style="width: 100%; flex-direction: row; justify-content: center; gap: 15px; padding: 20px; margin-bottom: 10px;">
-                            <i class="fab fa-youtube" style="font-size: 2rem; margin: 0;"></i>
-                            <span style="font-size: 1rem;">Écouter "Van Gogh" sur YouTube <i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-left: 5px;"></i></span>
-                        </a>
-                        
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Van Gogh — Virginio Aiello</strong><br>Appris en entier et maîtrisé au maximum. Un travail minutieux sur la fluidité et la sensibilité pour restituer toute la douceur de cette composition épurée.</p>
-                    </div>
-
-                    <!-- Morceau 2 : Una Mattina -->
-                    <div style="margin-bottom: 30px;">
-                        <h4 style="color: var(--couleur-accent, #6366f1); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 8px;">Morceau maîtrisé</h4>
-                        
-                        <a href="https://youtu.be/MPlkHxFA-Qg?si=04zolbH4Wjg_D5gl" class="bouton-doc" target="_blank" style="width: 100%; flex-direction: row; justify-content: center; gap: 15px; padding: 20px; margin-bottom: 10px;">
-                            <i class="fab fa-youtube" style="font-size: 2rem; margin: 0;"></i>
-                            <span style="font-size: 1rem;">Écouter "Una Mattina" sur YouTube <i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-left: 5px;"></i></span>
-                        </a>
-                        
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Una Mattina — Ludovico Einaudi</strong><br>Un classique incontournable de la musique contemporaine. Ce morceau m'a permis de travailler l'endurance, la régularité du tempo et l'indépendance de la main gauche.</p>
-                    </div>
-
-                    <!-- Morceau 3 : Beanie -->
-                    <div>
-                        <h4 style="color: var(--couleur-accent, #6366f1); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 8px;">En cours d'apprentissage</h4>
-                        
-                        <a href="https://youtu.be/mNDpCIJXpvs?si=VH2pwDQUsNkhqO1G" class="bouton-doc" target="_blank" style="width: 100%; flex-direction: row; justify-content: center; gap: 15px; padding: 20px; margin-bottom: 10px;">
-                            <i class="fab fa-youtube" style="font-size: 2rem; margin: 0;"></i>
-                            <span style="font-size: 1rem;">Écouter "Beanie" sur YouTube <i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-left: 5px;"></i></span>
-                        </a>
-                        
-                        <p style="color: var(--texte-gris); margin: 0; font-size: 0.95rem;"><strong>Beanie — Chezile</strong><br>Mon défi actuel. Un univers plus moderne et rythmé, idéal pour casser la routine et développer une meilleure coordination sur des accords syncopés.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <section id="cv" class="conteneur">
-            <h2 class="titre-section">MON C.V</h2>
-            <div class="conteneur-cv">
-                <img src="images/mage_melvin_cv.jpg" alt="Aperçu de mon CV" class="image-cv">
-                <br><br>
-                <a href="documents/mage_melvin_cv.pdf" class="bouton-plein" download="CV_Mage_Melvin.pdf">
-                    Télécharger le CV
-                </a>
-            </div>
-        </section>
-
-        <section id="contact" class="conteneur">
-            <h2 class="titre-section">ME CONTACTER</h2>
-            <div class="boite-contact">
-                <p>N'hésitez pas à me contacter pour échanger sur la cybersécurité ou pour de futures opportunités professionnelles !</p>
-            </div>
-            <div class="liens-contact">
-                <a href="mailto:melvin.mage@etu.uca.fr"><i class="fas fa-envelope"></i> E-mail</a>
-                <span class="email-texte">melvin.mage@etu.uca.fr</span>
-            </div>
-            <div class="reseaux-sociaux">
-                <span><i class="fas fa-globe"></i> Réseaux Sociaux</span>
-                <div class="icones-reseaux">
-                    <a href="https://www.linkedin.com/in/melvin-mage" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/melvinmage" target="_blank"><i class="fab fa-github"></i></a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="logo-footer">M²</div>
-        <p>© 2026 - MAGE Melvin</p>
-    </footer>
-
-    <script>
-        const burger = document.getElementById('burger-menu');
-        const nav = document.getElementById('nav-links');
-        const links = document.querySelectorAll('.liens-nav a');
-
-        // Ouvre/Ferme le menu quand on clique sur le burger
-        burger.addEventListener('click', () => {
-            nav.classList.toggle('active');
-        });
-
-        // Referme le menu automatiquement quand on clique sur un lien
-        links.forEach(link => {
-            link.addEventListener('click', () => {
-                nav.classList.remove('active');
-            });
-        });
-
-        // --- LOGIQUE DU SLIDER PROJETS ---
-        const slider = document.getElementById('slider-projets');
-        const btnPrev = document.getElementById('prev-projet');
-        const btnNext = document.getElementById('next-projet');
-
-        if (slider && btnPrev && btnNext) {
-            btnNext.addEventListener('click', () => {
-                // Récupère la largeur d'une carte dynamique + son gap
-                const largeurCarte = slider.querySelector('.carte-projet').offsetWidth + 20;
-                slider.scrollLeft += largeurCarte;
-            });
-
-            btnPrev.addEventListener('click', () => {
-                const largeurCarte = slider.querySelector('.carte-projet').offsetWidth + 20;
-                slider.scrollLeft -= largeurCarte;
-            });
-        }
-    </script>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="scene">
+  <img class="c" srcset="images/ciel-1920.webp 1920w,images/ciel-3840.webp 3840w" sizes="max(100vw,178vh)" src="images/ciel-1920.webp" alt="">
+  <h1 aria-label="Melvin Mage"><span>Melvin</span> <span>Mage</span></h1>
+  <img class="c" srcset="images/crete-1920.webp 1920w,images/crete-3840.webp 3840w" sizes="max(100vw,178vh)" src="images/crete-1920.webp" alt="Crête près du lac Noir, en Suisse">
+  <div class="ombre"></div>
+  <img class="moi" src="images/melvin-sourire.webp" width="809" height="1056" alt="Melvin Mage, bras croisés, en T-shirt noir">
+  <nav aria-label="Navigation principale"><a href="#alternance">Alternance</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+  <p class="p g">La semaine, je m’occupe de réseaux.</p>
+  <p class="p d">Le week-end, je vais là où il n’y en a pas.</p>
+</header>
+
+<main id="contenu">
+<section class="intro" aria-label="Présentation">
+  <p>Je travaille sur le réseau d’une métropole et j’apprends à le défendre. Je commence par comprendre comment ça marche, parce que je me vois mal protéger un réseau que je ne connais pas.</p>
+  <p>Plus tard, je veux me spécialiser en cyberdéfense. Après le BUT, j’aimerais entrer dans une école d’ingénieurs en alternance, en septembre 2028.</p>
+</section>
+
+<section class="alternance" id="alternance">
+  <div class="tete">
+    <h2>Un mois sur deux, à la Métropole</h2>
+    <p>Je suis en alternance à Clermont Auvergne Métropole depuis septembre 2026. On est six dans le bureau à faire tourner le réseau de la collectivité. Je n’y reste pas toujours, parce qu’une à cinq fois par semaine je pars sur un chantier. Depuis septembre, il y a eu plusieurs écoles, le muséum Henri-Lecoq et la Maison des sports.</p>
+  </div>
+  <img class="baie" srcset="images/rack-1500.webp 1500w,images/rack-3000.webp 3000w" sizes="(max-width:700px) 125vw,100vw" src="images/rack-1500.webp" width="1500" height="717" loading="lazy" alt="Illustration 3D d’une baie réseau avec deux switchs et leurs panneaux de brassage, reliés par des câbles bleus, blancs et jaunes">
+  <div class="mission">
+    <h3>Une école à migrer en une journée, avec les élèves sur place</h3>
+    <dl>
+      <dt>Préparer</dt><dd>J’ai fait l’audit des trois bâtiments, reliés par fibre. Ensuite, j’ai configuré les nouveaux switchs en atelier et préparé un plan de branchement port par port.</dd>
+      <dt>Basculer</dt><dd>Un jour d’octobre 2026, avec l’école ouverte, j’ai débranché et retiré les anciens switchs. J’ai posé les nouveaux, puis j’ai tout rebranché et tout vérifié.</dd>
+      <dt>Chercher</dt><dd>Il y avait des imprimantes introuvables. Avec leur nom, j’ai retrouvé leur adresse, puis le port où elles étaient branchées.</dd>
+      <dt>Résultat</dt><dd>Il y a quatre switchs au lieu de six, et huit réseaux séparés par usage au lieu de deux. Pour passer de l’un à l’autre, on traverse le pare-feu.</dd>
+    </dl>
+    <a class="lien" href="projets/alternance.html">Lire toute l’histoire de cette migration</a>
+  </div>
+</section>
+
+<section class="projets" id="projets">
+  <h2>Projets</h2>
+  <article class="patapied" id="patapied">
+    <img class="basket" src="images/patapied-switch.webp" width="2479" height="921" loading="lazy" alt="Basket blanche dont le lacet, un câble réseau bleu, est branché à un petit switch">
+    <h3>Patapied<span class="genre">Le réseau complet d’une entreprise fictive, 2026</span></h3>
+    <div class="txt">
+      <p>On était trois pour monter le réseau, les serveurs, la téléphonie et les sauvegardes. Moi, j’avais le routage Cisco, l’Active Directory et le DHCP.</p>
+      <p>On avait d’abord mis le DHCP, qui donne leur adresse aux machines, sur un serveur Linux. Sauf que les PC Windows s’enregistraient mal dans le DNS, donc on l’a passé sur Windows Server.</p>
+      <a class="lien" style="--b:#10200e;--t:#fff" href="projets/patapied.html">Lire la documentation</a>
+    </div>
+  </article>
+
+  <article class="louche" id="lien-louche">
+    <div class="haut">
+      <div class="enseigne">
+        <img src="images/lienlouche-logo.svg" width="1468" height="1528" alt="">
+        <h3>Le Lien Louche<span class="genre">Une chaîne sur les arnaques du quotidien, depuis décembre 2026</span></h3>
+      </div>
+      <div>
+        <p>Des vidéos courtes qui expliquent une arnaque et le réflexe à avoir pour l’éviter. Elles sont sur YouTube, Instagram et TikTok.</p>
+        <p>Je choisis les sujets, je vérifie les sources et je valide chaque vidéo. Pour l’écriture, l’animation et la voix, j’utilise l’IA.</p>
+        <a class="lien" style="--b:#150402;--t:#fff" href="https://lelienlouche.mmage.fr/">Voir la chaîne</a>
+      </div>
+    </div>
+    <ul class="bobine" tabindex="0" aria-label="Les huit premières vidéos">
+      <li><a href="https://www.youtube.com/shorts/X8z_uhKTsP8"><img src="images/video-1.webp" width="540" height="960" loading="lazy" alt="">« Il y a pire que ça », le message effacé du patron de Cloudflare</a></li>
+      <li><a href="https://www.youtube.com/shorts/OibJRALukdc"><img src="images/video-2.webp" width="540" height="960" loading="lazy" alt="">Ta voix clonée appelle ta mère, et le réflexe qui la protège</a></li>
+      <li><a href="https://www.youtube.com/shorts/LJ3_gz5MJDI"><img src="images/video-3.webp" width="540" height="960" loading="lazy" alt="">À 17 ans, il a piraté Obama et Elon Musk avec un simple téléphone</a></li>
+      <li><a href="https://www.youtube.com/shorts/4PMeWsj-r6I"><img src="images/video-4.webp" width="540" height="960" loading="lazy" alt="">2 € de parking, la carte vidée, le piège du faux QR code</a></li>
+      <li><a href="https://www.youtube.com/shorts/BG3ebkM1rPc"><img src="images/video-5.webp" width="540" height="960" loading="lazy" alt="">Il a stoppé une cyberattaque mondiale avec un site à 10 dollars</a></li>
+      <li><a href="https://www.youtube.com/shorts/W4GCVGbSyVA"><img src="images/video-6.webp" width="540" height="960" loading="lazy" alt="">Ta box TV à 30 € bosse la nuit… pour des pirates</a></li>
+      <li><a href="https://www.youtube.com/shorts/VbrXnxSrUTs"><img src="images/video-7.webp" width="540" height="960" loading="lazy" alt="">Ton hôtel t’écrit sur WhatsApp… ce n’est pas ton hôtel</a></li>
+      <li><a href="https://www.youtube.com/shorts/iVmwPaUG134"><img src="images/video-8.webp" width="540" height="960" loading="lazy" alt="">Ils visaient près d’un milliard… une lettre les a fait trébucher</a></li>
+    </ul>
+  </article>
+
+  <article class="lab" id="homelab">
+    <div class="txt">
+      <h3>Home lab<span class="genre">Mon serveur à la maison, depuis décembre 2026</span></h3>
+      <p>C’est un Lenovo ThinkCentre M73, un mini PC de 18 cm de côté sous Debian. Il reste allumé chez moi, et c’est lui qui publie les vidéos du Lien Louche.</p>
+      <p>J’y héberge aussi deux de mes applis. Je n’ai pas encore fait de cyber dessus, c’est la suite.</p>
+      <a class="lien" style="--b:#10200e;--t:#fff" href="projets/homelab.html">Voir ce qu’il fait tourner</a>
+    </div>
+    <img src="images/homelab-m73.webp" srcset="images/homelab-m73-1200.webp 1200w,images/homelab-m73.webp 2600w" sizes="(max-width:700px) 116vw,68vw" width="2600" height="1300" loading="lazy" alt="Mini PC Lenovo ThinkCentre M73 noir, relié à un câble réseau bleu">
+  </article>
+
+  <div class="duo">
+    <article class="skills" id="cyberskills">
+      <img src="images/cyberskills-cle.webp" width="1400" height="1000" loading="lazy" alt="Clé vert sombre dont les dents montent en escalier">
+      <div class="txt">
+        <h3>CyberSkills<span class="genre">Application web, 2026</span></h3>
+        <p>On a fait cette application à deux. Elle sert à suivre ses compétences en cybersécurité, par catégorie et par niveau.</p>
+        <p>Elle est en PHP et MySQL. Côté sécurité, on a protégé les requêtes SQL, haché les mots de passe et géré les sessions.</p>
+        <a class="lien" style="--b:#10200e;--t:#fff" href="projets/cyberskills.html">Lire la documentation</a>
+      </div>
+    </article>
+    <article class="life" id="90s-life">
+      <img src="images/90s-life-detoure.webp" width="1868" height="1363" loading="lazy" alt="Logo du serveur 90’s Life">
+      <div class="txt">
+        <h3>90’s Life<span class="genre">Serveur de jeu FiveM</span></h3>
+        <p>J’ai développé ce serveur de jeu en Lua. Au lancement, il y avait plus de 140 joueurs connectés en même temps.</p>
+        <p>Et puis il y a eu une dispute. Un collaborateur avait tous les accès, et il a tout supprimé. C’est ce qui m’a donné envie de faire de la cybersécurité.</p>
+        <a class="lien" href="projets/90s-life.html">Lire toute l’histoire</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="parcours" id="parcours">
+  <h2>Parcours</h2>
+  <figure><img src="images/coffrage.webp" width="1000" height="1250" loading="lazy" alt="Coffrage en bois jaune posé sur un chantier"><figcaption>Un coffrage du chantier InspiRe, été 2025.</figcaption></figure>
+  <dl>
+    <dt>2026 à 2028</dt><dd><b>Apprenti administrateur systèmes et réseaux</b>Clermont Auvergne Métropole, Direction des Usages Numériques</dd>
+    <dt>2025 à 2028</dt><dd><b>BUT Réseaux et Télécommunications</b>Parcours Cybersécurité, IUT Clermont Auvergne, Aubière<details><summary>Mes résultats</summary><div class="volet"><ul class="notes"><li><b>2<sup>e</sup></b>de la promotion au premier semestre</li><li><b>1<sup>er</sup></b>de la promotion au deuxième semestre</li><li><b>20</b>Technologies Web</li><li><b>19,58</b>Analyse et traitement de données</li><li><b>18,80</b>Réseaux locaux et équipements actifs</li></ul><a class="feuille" href="documents/notes_but_public.pdf" target="_blank" rel="noopener"><img src="images/doc-notes-but.webp" width="620" height="877" loading="lazy" alt=""><span>Voir le relevé complet</span></a></div></details></dd>
+    <dt>Été 2025</dt><dd><b>Ouvrier de travaux publics, en intérim</b>Eurovia, quatre semaines sur le chantier InspiRe</dd>
+    <dt>2025</dt><dd><b>Baccalauréat général, mention Très Bien</b>Mathématiques et NSI, lycée Pierre-Joël Bonté, Riom<details><summary>Mes notes</summary><div class="volet"><ul class="notes"><li><b>20</b>NSI</li><li><b>20</b>Grand oral</li><li><b>15</b>Mathématiques</li><li><b>16,08</b>Moyenne générale</li></ul><a class="feuille" href="documents/notes_bac_public.pdf" target="_blank" rel="noopener"><img src="images/doc-notes-bac.webp" width="620" height="877" loading="lazy" alt=""><span>Voir le relevé complet</span></a></div></details></dd>
+    <dt>Langues</dt><dd><b>Anglais B2, espagnol B1+</b>Certificat Cambridge et section européenne au lycée<div class="langues"><details><summary>Anglais B2</summary><div class="volet"><ul class="notes"><li><b>B2</b>à l’écrit comme à l’oral</li><li><b>17,8</b>à l’évaluation de section européenne</li></ul><a class="feuille" href="documents/cambridge_public.pdf" target="_blank" rel="noopener"><img src="images/doc-cambridge.webp" width="620" height="877" loading="lazy" alt=""><span>Voir le certificat Cambridge</span></a><a class="feuille" href="documents/attestation_langues_public.pdf" target="_blank" rel="noopener"><img src="images/doc-attestation-langues.webp" width="620" height="877" loading="lazy" alt=""><span>Voir l’attestation de langues</span></a></div></details><details><summary>Espagnol B1+</summary><div class="volet"><ul class="notes"><li><b>B2</b>en compréhension, écrite et orale</li><li><b>B1</b>en expression, écrite et orale</li></ul><a class="feuille" href="documents/attestation_langues_public.pdf" target="_blank" rel="noopener"><img src="images/doc-attestation-langues.webp" width="620" height="877" loading="lazy" alt=""><span>Voir l’attestation de langues</span></a></div></details></div></dd>
+  </dl>
+</section>
+
+<section aria-labelledby="hors">
+  <div class="sancy" id="randos">
+    <img class="c" srcset="images/sancy-1920.webp 1920w,images/sancy-3840.webp 3840w" sizes="max(100vw,178vh)" src="images/sancy-1920.webp" loading="lazy" alt="Crêtes du Sancy">
+    <div><h2 id="hors">Loin des écrans</h2>
+    <p>Dès que je peux, je vais marcher. Je me suis baladé partout en Auvergne et pas mal en Suisse, et parfois je dors sur place, en bivouac.</p>
+    <a class="lien" href="projets/randos.html">Voir mes randos</a></div>
+  </div>
+  <div class="piano" id="piano">
+    <img src="images/fauteuil.webp" width="1244" height="1244" loading="lazy" alt="Melvin de profil, assis dans un fauteuil en cuir devant une bibliothèque">
+    <div class="txt"><p>Je joue aussi du piano, et j’ai appris tout seul. Je viens de finir Where Is My Mind des Pixies, dans la version de Maxence Cyrin, et j’en suis extrêmement fier.</p>
+    <a class="lien" href="projets/piano.html">Voir ce que je joue</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <img class="c" srcset="images/couchant-1600.webp 1600w,images/couchant.webp 2212w" sizes="max(100vw,178vh)" src="images/couchant-1600.webp" width="2212" height="1244" loading="lazy" alt="">
+  <h2>Une alternance à proposer, ou juste une question ?</h2>
+  <div>
+    <a class="courriel" href="mailto:melvin.mage@etu.uca.fr">melvin.mage@etu.uca.fr</a>
+    <div class="liens"><a href="mage_melvin_cv.pdf">CV (PDF)</a><a class="reseau" href="https://www.linkedin.com/in/melvin-mage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a><a class="reseau" href="https://github.com/melvinmage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></div>
+  </div>
+</footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const o={duration:1500,easing:'cubic-bezier(.16,1,.3,1)'};
+  document.querySelector('h1').animate([{transform:'translateY(70%)'},{transform:'none'}],o);
+  document.querySelector('.moi').animate([{transform:'translateY(9%)'},{transform:'none'}],o);
+}
+
+// Le Lien Louche : carrousel infini, à attraper à la souris ou au doigt
+{
+  const bobine=document.querySelector('.bobine'),originaux=[...bobine.children],calme=matchMedia('(prefers-reduced-motion:reduce)');
+  const piste=document.createElement('div');piste.className='piste';piste.setAttribute('role','presentation');
+  for(let n=0;n<3;n++)for(const li of originaux){
+    const c=n?li.cloneNode(true):li;
+    if(n){c.setAttribute('aria-hidden','true');c.firstElementChild.tabIndex=-1}
+    piste.append(c);
+  }
+  bobine.append(piste);bobine.classList.add('infinie');
+  const VITESSE=38; // pixels par seconde
+  let x=0,tour=1,elan=0,tenu=null,glisse=false,survol=false,focus=false,visible=false,avant=0,dernierX=0,dernierT=0,cible=null;
+  const poser=()=>{x=((x%tour)-tour)%tour;piste.style.transform=`translate3d(${x}px,0,0)`};
+  const mesurer=()=>{const r=-x/tour;tour=piste.children[originaux.length].offsetLeft-piste.children[0].offsetLeft;x=-r*tour;poser()};
+  const image=t=>{
+    if(!visible)return;
+    const dt=Math.min((t-avant)/1000,.05);avant=t;
+    if(!tenu){
+      if(cible!==null){const d=cible*(1-Math.exp(-dt*10));x+=d;cible-=d;if(Math.abs(cible)<.5)cible=null}
+      else if(Math.abs(elan)>4){x+=elan*dt;elan*=Math.exp(-dt*2.6)}
+      else if(!survol&&!focus&&!calme.matches)x-=VITESSE*dt;
+      poser();
+    }
+    requestAnimationFrame(image);
+  };
+  new IntersectionObserver(([e])=>{
+    const v=e.isIntersecting;
+    if(v)piste.querySelectorAll('img').forEach(i=>i.loading='eager');
+    if(v&&!visible){visible=true;avant=performance.now();requestAnimationFrame(image)}
+    visible=v;
+  },{rootMargin:'200px'}).observe(bobine);
+  bobine.addEventListener('pointerdown',e=>{
+    if(e.button||!e.isPrimary)return;
+    tenu={id:e.pointerId,x0:e.clientX,x};glisse=false;elan=0;cible=null;dernierX=e.clientX;dernierT=e.timeStamp;
+  });
+  addEventListener('pointermove',e=>{
+    if(!tenu||e.pointerId!==tenu.id)return;
+    const d=e.clientX-tenu.x0;
+    if(!glisse&&Math.abs(d)<6)return;
+    if(!glisse){glisse=true;bobine.setPointerCapture(tenu.id);bobine.classList.add('tenue')}
+    const dt=e.timeStamp-dernierT;
+    if(dt>0){elan=.7*(e.clientX-dernierX)/dt*1000+.3*elan;dernierX=e.clientX;dernierT=e.timeStamp}
+    x=tenu.x+d;poser();
+  });
+  const lacher=e=>{
+    if(!tenu||e.pointerId!==tenu.id)return;
+    if(!glisse||e.timeStamp-dernierT>90)elan=0;
+    elan=Math.max(-2600,Math.min(2600,elan));
+    tenu=null;bobine.classList.remove('tenue');
+    setTimeout(()=>glisse=false); // après le clic que le navigateur envoie au relâchement
+  };
+  addEventListener('pointerup',lacher);addEventListener('pointercancel',lacher);
+  bobine.addEventListener('click',e=>{if(glisse){e.preventDefault();glisse=false}},true);
+  bobine.addEventListener('dragstart',e=>e.preventDefault());
+  bobine.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')survol=true});
+  bobine.addEventListener('pointerleave',()=>survol=false);
+  bobine.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();elan=0;cible=null;x-=e.deltaX;poser()}},{passive:false});
+  bobine.addEventListener('focusin',e=>{
+    if(!e.target.matches(':focus-visible'))return;
+    focus=true;elan=0;
+    const li=e.target.closest('li');if(!li)return;
+    const marge=parseFloat(getComputedStyle(bobine).getPropertyValue('scroll-padding-left'))||20;
+    x=marge-li.offsetLeft;poser();cible=null;
+  });
+  bobine.addEventListener('focusout',()=>focus=false);
+  bobine.addEventListener('keydown',e=>{
+    const s={ArrowRight:-1,ArrowLeft:1}[e.key];if(!s||e.target!==bobine)return;
+    e.preventDefault();elan=0;cible=(cible||0)+s*tour/originaux.length;
+  });
+  new ResizeObserver(mesurer).observe(bobine);mesurer();
+}
+</script>
 </body>
-
 </html>

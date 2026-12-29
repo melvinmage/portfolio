@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr" style="--fond:#fff;--encre:#10200e;--accent:#1d4fd8;--sur:#fff;--nom:min(21vw,36vh);--large:min(170vw,265vh)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon home lab, Melvin Mage</title>
+<meta name="description" content="Le mini PC sous Debian qui fait tourner mes projets chez moi, et comment il publie les vidéos du Lien Louche.">
+<meta name="author" content="Melvin Mage">
+<link rel="canonical" href="https://mmage.fr/projets/homelab.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Melvin Mage"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Mon home lab, Melvin Mage"><meta property="og:description" content="Le mini PC sous Debian qui fait tourner mes projets chez moi, et comment il publie les vidéos du Lien Louche.">
+<meta property="og:url" content="https://mmage.fr/projets/homelab.html"><meta property="og:image" content="https://mmage.fr/images/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Melvin Mage devant une montagne">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml"><link rel="icon" href="../images/favicon.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&display=swap">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="page.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<nav class="barre" aria-label="Navigation principale"><a href="../">Melvin Mage</a><a href="../#projets">Projets</a><a href="../#contact">Contact</a></nav>
+<main id="contenu">
+<header class="ouverture" style="--ratio:1/.72">
+<h1>Home lab</h1>
+<img class="objet" style="translate:-25.3% 0" src="../images/homelab-m73-large.webp" srcset="../images/homelab-m73-large-1700.webp 1700w,../images/homelab-m73-large.webp 4420w" sizes="170vw" width="4420" height="1300" alt="Mini PC Lenovo ThinkCentre M73 noir, relié à un câble réseau bleu">
+</header>
+<section class="accroche" aria-label="Présentation"><p>Chez moi, un mini PC de 18 cm de côté fait tourner mes projets. Mon ordinateur peut être éteint, ça continue sans lui.</p><dl class="faits"><dt>Machine</dt><dd>Lenovo ThinkCentre M73 Tiny</dd><dt>Dedans</dt><dd>Intel Core i3-4130T, 8 Go de mémoire, SSD de 120 Go</dd><dt>Système</dt><dd>Debian, installé le 16 décembre 2026</dd></dl></section>
+<section class="chap">
+<h2>Avant, il fallait laisser mon PC allumé</h2>
+<div>
+<p>Au début, Le Lien Louche tournait sur mon PC Windows. Quand je l’éteignais, plus aucune vidéo ne partait.</p>
+<p>Le 19 décembre, j’ai tout déplacé sur le M73. Je l’administre à distance en SSH, et si un service plante, Debian le relance tout seul.</p>
+</div>
+</section>
+<section class="chap accent">
+<h2>Comment une vidéo est publiée</h2>
+<div>
+<p>Rien ne part tant que je n’ai pas donné mon accord.</p>
+</div>
+<ol class="piste large pleine"><li><b>Je valide</b>Je regarde la vidéo et ses miniatures, puis je choisis l’heure.</li>
+<li><b>Il vérifie</b>Toutes les cinq minutes, il cherche si une vidéo validée doit partir.</li>
+<li><b>Il publie</b>Il l’envoie sur YouTube, Instagram et TikTok, sans la poster deux fois.</li>
+<li><b>Il range</b>Une fois la vidéo en ligne, il fait le ménage dans les dossiers.</li></ol></section>
+<section class="chap">
+<h2>Mes deux applis</h2>
+<div>
+<h3>Fonte</h3><p>C’est mon appli de musculation. Elle doit marcher quand je ne suis pas chez moi, donc elle passe par un tunnel, ce qui m’évite d’ouvrir un port sur ma box.</p><h3>Oktav</h3><p>Celle-là sert à apprendre le piano. Elle ne marche que sur mon réseau, à la maison.</p>
+</div>
+</section>
+<section class="chap nuit">
+<h2>Et si une mise à jour casse tout ?</h2>
+<div>
+<p>Fonte a son propre utilisateur sur la machine. Elle ne peut pas aller lire les dossiers des autres projets, et sa mémoire est limitée pour ne pas ralentir le reste.</p>
+<p>Avant chaque mise à jour, les tests se lancent. La version d’avant reste sur le disque, donc je peux revenir en arrière. Il y a aussi une sauvegarde par jour, et je garde les quatorze dernières.</p>
+</div>
+</section>
+<section class="chap">
+<h2>Et la cyber ?</h2>
+<div>
+<p>Je n’en ai pas encore fait dessus. Pour l’instant, le M73 me sert à héberger mes projets et à pratiquer Linux en dehors des cours.</p>
+<p>La suite, c’est de m’en servir pour la sécurité.</p>
+</div>
+</section>
+</main>
+<a class="suite" style="--sb:#0b1210;--st:#fff" href="alternance.html">À lire ensuite<b>Mon alternance</b></a>
+<footer class="bas"><a href="../#homelab">Retour à l’accueil</a><a href="mailto:melvin.mage@etu.uca.fr">melvin.mage@etu.uca.fr</a><a href="../mage_melvin_cv.pdf">CV (PDF)</a><a class="reseau" href="https://www.linkedin.com/in/melvin-mage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a><a class="reseau" href="https://github.com/melvinmage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></footer>
+</body>
+</html>

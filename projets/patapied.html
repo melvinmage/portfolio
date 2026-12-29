@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr" style="--fond:#dcebf6;--encre:#10200e;--accent:#10200e;--sur:#fff;--nom:min(24vw,46vh);--large:max(74vw,104vh)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patapied, le réseau d’une entreprise, Melvin Mage</title>
+<meta name="description" content="Documentation du projet Patapied, le réseau complet d’une entreprise fictive avec Cisco, Active Directory, téléphonie et sauvegardes.">
+<meta name="author" content="Melvin Mage">
+<link rel="canonical" href="https://mmage.fr/projets/patapied.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Melvin Mage"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Patapied, le réseau d’une entreprise, Melvin Mage"><meta property="og:description" content="Documentation du projet Patapied, le réseau complet d’une entreprise fictive avec Cisco, Active Directory, téléphonie et sauvegardes.">
+<meta property="og:url" content="https://mmage.fr/projets/patapied.html"><meta property="og:image" content="https://mmage.fr/images/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Melvin Mage devant une montagne">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml"><link rel="icon" href="../images/favicon.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&display=swap">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="page.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<nav class="barre" aria-label="Navigation principale"><a href="../">Melvin Mage</a><a href="../#projets">Projets</a><a href="../#contact">Contact</a></nav>
+<main id="contenu">
+<header class="ouverture" style="--large:min(88vw,142vh)">
+<img class="objet" src="../images/patapied-basket.webp" width="2688" height="1512" alt="">
+<h1>Patapied</h1>
+<img class="objet" src="../images/patapied-basket-detouree.webp" width="2688" height="1512" alt="Basket blanche dont les lacets sont un câble réseau bleu">
+</header>
+<section class="accroche" aria-label="Présentation"><p>Patapied vend des chaussures et n’existe pas. Par contre, son réseau existe vraiment, parce qu’on l’a monté à trois, du premier câble jusqu’aux sauvegardes.</p><dl class="faits"><dt>Cadre</dt><dd>Projet de première année de BUT, juin 2026</dd><dt>Ma part</dt><dd>Routeur et switch Cisco, Active Directory, DHCP, coup de main sur le web</dd><dt>Andréas Josserand</dt><dd>Serveurs Linux, base de données et boutique en ligne bilingue</dd><dt>Gabriel Joyeux</dt><dd>Téléphonie, sauvegardes, sonde de surveillance et liaison avec les autres groupes</dd></dl></section>
+<nav class="sommaire" aria-label="Sommaire"><ul><li><a href="#reseau">Le réseau</a></li><li><a href="#internet">Internet</a></li><li><a href="#annuaire">Annuaire et DHCP</a></li><li><a href="#prises">Prises réseau</a></li><li><a href="#wifi">Wi-Fi</a></li><li><a href="#telephonie">Téléphonie</a></li><li><a href="#surveillance">Surveillance</a></li><li><a href="#fichiers">Fichiers et sauvegardes</a></li></ul></nav>
+<section class="chap clair" id="reseau">
+<h2>Quatre réseaux dans un seul switch</h2>
+<div>
+<div class="table" tabindex="0" role="region" aria-label="Les quatre réseaux"><table><thead><tr><th scope="col">Réseau</th><th scope="col">Pour qui</th><th scope="col">Adresses</th></tr></thead><tbody>
+<tr><th scope="row">VLAN&nbsp;10</th><td>Finance</td><td>192.168.10.0/24</td></tr>
+<tr><th scope="row">VLAN&nbsp;20</th><td>Ressources humaines et <span class="n">Wi-Fi</span> interne</td><td>192.168.20.0/24</td></tr>
+<tr><th scope="row">VLAN&nbsp;30</th><td>Serveurs et surveillance, en adresses fixes</td><td>192.168.30.0/24</td></tr>
+<tr><th scope="row">VLAN&nbsp;40</th><td><span class="n">Wi-Fi</span> des invités</td><td>192.168.40.0/24</td></tr></tbody></table></div>
+<p style="margin-top:2rem">Il n’y a qu’un câble entre le routeur et le switch. J’ai donc découpé ce port en quatre sous-interfaces, une par réseau. Chacune est la passerelle de son réseau, et trois d’entre elles envoient les demandes d’adresse au serveur DHCP.</p>
+<pre tabindex="0"><code>interface GigabitEthernet0/0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.254 255.255.255.0
+ ip helper-address 192.168.30.20</code></pre>
+<p style="margin-top:1.6rem">Les configurations complètes sont en ligne, celle du <a href="https://mmage.fr/patapied/assets/cfg/config_routeur.cfg">routeur</a> et celle du <a href="https://mmage.fr/patapied/assets/cfg/config_switch.cfg">switch</a>.</p>
+</div>
+</section>
+<section class="chap" id="internet">
+<h2>Deux erreurs et plus d’Internet</h2>
+<div>
+<p>Un petit réseau de deux adresses relie le routeur au pare-feu Stormshield. Au début, c’était le routeur qui traduisait les adresses. On a donné ce travail au pare-feu, pour que tout soit contrôlé au même endroit.</p>
+<p>Juste après, plus rien ne sortait. On avait laissé actif le profil de filtrage qui bloque tout, et en plus la règle de traduction était sur la mauvaise interface.</p>
+</div>
+<figure class="large"><img src="../images/doc-fw-4.webp" width="1111" height="195" loading="lazy" alt="Règle de traduction d’adresses dans l’interface du pare-feu Stormshield"><figcaption>La règle finale, dans le pare-feu.</figcaption></figure></section>
+<section class="chap clair" id="annuaire">
+<h2>L’annuaire et le DHCP</h2>
+<div>
+<p>Le domaine patapied.local est sur Windows Server 2022. J’ai rangé les comptes par service, avec Finance, RH, Technique et les postes nomades. La règle est la même pour tout le monde. Il faut douze caractères minimum, et au bout de cinq erreurs le compte est bloqué cinq minutes.</p><figure><img src="../images/doc-ad-5.webp" width="782" height="226" loading="lazy" alt="Éditeur de stratégie de groupe avec douze caractères, cinq tentatives, cinq minutes de verrouillage"><figcaption>La stratégie appliquée à tout le domaine.</figcaption></figure><h3>Le DHCP n’était pas sur la bonne machine</h3><p>On l’avait d’abord mis sur un serveur Linux. Les PC recevaient bien une adresse, sauf qu’ils ne s’enregistraient pas dans le DNS de Windows. Du coup, on l’a passé sur Windows Server, avec l’annuaire et le DNS.</p><figure><img src="../images/doc-ad-2.webp" width="590" height="323" loading="lazy" alt="Console Active Directory avec les quatre unités d’organisation de Patapied"><figcaption>Le même rangement, dans l’annuaire.</figcaption></figure>
+</div>
+</section>
+<section class="chap accent" id="prises">
+<h2>Brancher un PC ne suffit pas pour entrer</h2>
+<div>
+<h3>Un seul serveur a le droit de distribuer des adresses</h3><p>Si quelqu’un branche son propre serveur DHCP sur une prise, le switch ignore ses réponses. Ça s’appelle le DHCP snooping, et c’est moi qui choisis les ports auxquels il fait confiance.</p><h3>Chaque prise retient ses appareils</h3><p>Le switch mémorise les deux ou trois premières adresses MAC qu’il voit sur un port. S’il en voit une de plus, il coupe la prise.</p><pre tabindex="0"><code>switchport port-security maximum 2
+switchport port-security mac-address sticky
+switchport port-security</code></pre>
+</div>
+</section>
+<section class="chap" id="wifi">
+<h2>Une borne moins capable que prévu</h2>
+<div>
+<p>On voulait plusieurs réseaux <span class="n">Wi-Fi</span> sur une seule borne, avec un compte par utilisateur. Sauf que la borne D-Link qu’on nous avait prêtée ne savait faire ni l’un ni l’autre.</p>
+<p>J’ai donc laissé un seul réseau sur le port du switch, le VLAN 20. Le <span class="n">Wi-Fi</span> interne marche. Celui des invités est prêt sur le routeur, il manque juste une meilleure borne.</p>
+</div>
+</section>
+<section class="chap clair" id="telephonie">
+<h2>Faire sonner le groupe d’à côté</h2>
+<div>
+<p>Gabriel a installé Asterisk et deux téléphones Yealink, les postes 101 et 102. Il y avait deux pilotes sur le même port, donc il a gardé le plus récent, PJSIP.</p>
+<p>Ensuite, il fallait appeler l’entreprise du groupe voisin, et là, on n’entendait rien. En capturant le trafic, on a trouvé trois problèmes. La traduction d’adresses changeait l’expéditeur, il manquait une redirection sur leur routeur, et les ports de la voix étaient fermés. Une fois tout ça corrigé, on pouvait s’appeler dans les deux sens.</p><figure><img src="../images/patapied-telephone.webp" width="384" height="512" loading="lazy" alt="Téléphone IP Yealink du projet, en train de sonner"><figcaption>Un appel reçu sur le Yealink.</figcaption></figure>
+</div>
+</section>
+<section class="chap nuit" id="surveillance">
+<h2>Voir l’attaque, puis la bloquer</h2>
+<div>
+<p>Gabriel a écrit deux sondes en Bash. La première repère quelqu’un qui essaie plein de mots de passe à la suite sur le site, et la deuxième écoute les alertes du switch. La page de surveillance se met à jour toutes les 2,5 secondes, et on peut y débloquer une adresse à la main.</p><h3>Quinze alertes pour une seule attaque</h3><p>Au début, une seule attaque créait entre 8 et 15 lignes identiques. Maintenant, il y a un index unique dans la base, donc les doublons sont refusés.</p><figure><img src="../images/doc-db-table.webp" width="843" height="339" loading="lazy" alt="Table des alertes dans MariaDB, une ligne par événement"><figcaption>La table des alertes, une ligne par événement.</figcaption></figure>
+</div>
+<figure class="large"><img src="../images/doc-web-iptables.webp" width="1604" height="409" loading="lazy" alt="Journal de la page de surveillance avec cinq tentatives, puis l’adresse bloquée par le pare-feu"><figcaption>Cinq tentatives, puis le blocage.</figcaption></figure></section>
+<section class="chap clair" id="fichiers">
+<h2>Les fichiers et les sauvegardes</h2>
+<div>
+<h3>Un dossier par service</h3><p>Finance et RH ont chacun leur dossier partagé, limité à 10 Go. Comme ça, si l’un remplit le sien, l’autre peut continuer à travailler. Le lecteur réseau apparaît tout seul quand on ouvre sa session.</p><h3>Une copie chaque nuit</h3><p>À minuit, un script compresse les données et les envoie sur une autre machine par une connexion chiffrée. On garde sept jours d’historique. L’annuaire Windows a sa propre sauvegarde, tous les jours aussi.</p><a class="lien" style="--b:#10200e;--t:#fff" href="https://mmage.fr/patapied/">Voir la documentation d’origine</a>
+</div>
+</section>
+</main>
+<a class="suite" style="--sb:#ffc53a;--st:#10200e" href="cyberskills.html">À lire ensuite<b>CyberSkills</b></a>
+<footer class="bas"><a href="../#patapied">Retour à l’accueil</a><a href="mailto:melvin.mage@etu.uca.fr">melvin.mage@etu.uca.fr</a><a href="../mage_melvin_cv.pdf">CV (PDF)</a><a class="reseau" href="https://www.linkedin.com/in/melvin-mage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a><a class="reseau" href="https://github.com/melvinmage"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></footer>
+</body>
+</html>
